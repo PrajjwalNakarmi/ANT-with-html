@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="css/dashboard.css" />
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h1 class="logo">Annotation Tool</h1>
+
+    <nav class="menu">
+      <a class="active">Dashboard</a>
+      <a>User</a>
+      <a>Tags</a>
+    </nav>
+
+    <div class="sidebar-user">
+      <strong>Username</strong>
+      <small>Role: Admin</small>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <h1>Admin Dashboard</h1>
+    <p class="subtitle">System Overview</p>
+
+    <!-- Stats -->
+    <section class="stats">
+      <div class="card">
+        <h2>24</h2>
+        <p>Total Projects</p>
+        <small>18 Active | 6 Completed</small>
+        <hr />
+        <small>Total Images: 123,456</small><br />
+        <small>Total Annotations: 456,789</small>
+      </div>
+
+      <div class="card">
+        <h2>48</h2>
+        <p>Total Users</p>
+        <small>5 Uploaders | 38 Annotators</small>
+      </div>
+    </section>
+
+    <!-- Recent Projects -->
+    <section>
+      <h3>Recent Projects (last 30 days)</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Project Name</th>
+            <th>Images</th>
+            <th>Uploader</th>
+            <th>Annotators</th>
+            <th>Status</th>
+            <th>View</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Project Alpha</td>
+            <td>4500</td>
+            <td>Admin</td>
+            <td>8</td>
+            <td><span class="status active">Active</span></td>
+            <td><button>View</button></td>
+          </tr>
+          <tr>
+            <td>Project Beta</td>
+            <td>3200</td>
+            <td>User1</td>
+            <td>5</td>
+            <td><span class="status completed">Completed</span></td>
+            <td><button>View</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Recent Activity -->
+    <section>
+      <h3>Recent Activity</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Project</th>
+            <th>Timestamp</th>
+            <th>Type</th>
+            <th>Action</th>
+            <th>Role</th>
+            <th>Detail</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Project Alpha</td>
+            <td>2024-12-26 14:32</td>
+            <td><span class="tag error">Error</span></td>
+            <td>Image upload failed</td>
+            <td>Uploader</td>
+            <td>File corrupted</td>
+          </tr>
+          <tr>
+            <td>Project Beta</td>
+            <td>2024-12-26 14:35</td>
+            <td><span class="tag success">Success</span></td>
+            <td>Annotation completed</td>
+            <td>Annotator</td>
+            <td>Reviewed</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+</body>
+</html>
